@@ -1,4 +1,10 @@
-# Repair Bench — Prove the Fix
+# Repair Bench: Prove the Fix
+
+Repair Bench checks whether a proposed accessibility fix actually works, not whether it looks right. A headless Chromium run watches real pointer, keyboard and focus behavior. Cosmetic ARIA changes are rejected and functional repairs pass.
+
+- Run it: see [Run local demo](#run-local-demo).
+- Test it: see [Tests](#tests).
+- Limits, AI assistance and project status: read the notes below before relying on it.
 
 **Status:** public MIT-licensed repository and hackathon entry under preparation; no final submission receipt has been verified. AI-assisted code and tests.
 
